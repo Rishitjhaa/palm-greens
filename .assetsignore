@@ -1,0 +1,13 @@
+.git/
+.wrangler/
+.vscode/
+node_modules/
+.gitignore
+.assetsignore
+wrangler.jsonc
+ASSET-REPLACEMENT-GUIDE.md
+.env*
+.dev.vars*
+.github/
+assets/README.md
+handover/

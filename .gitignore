@@ -1,0 +1,6 @@
+.wrangler/
+node_modules/
+.vscode/
+.env*
+.dev.vars*
+handover/
